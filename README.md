@@ -3,7 +3,7 @@
 [![CI](https://github.com/jolars/panache-action/actions/workflows/ci.yml/badge.svg)](https://github.com/jolars/panache-action/actions/workflows/ci.yml)
 
 A GitHub Action that installs [Panache](https://github.com/jolars/panache) and
-runs formatting and lint checks in CI.
+runs formatting and lint checks for Quarto and other Markdown flavors in CI.
 
 The action installs prebuilt release artifacts and supports GitHub-hosted
 runners for Linux, macOS, and Windows on both x64 and ARM64. Downloaded

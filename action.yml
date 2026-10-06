@@ -1,5 +1,5 @@
 name: "panache-action"
-description: "Install Panache and run format/lint checks"
+description: "Check Quarto and other Markdown flavors with Panache"
 author: "jolars"
 inputs:
   path:
